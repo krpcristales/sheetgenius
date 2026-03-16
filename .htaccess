@@ -1,0 +1,15 @@
+# SheetGenius AI - Apache Configuration
+Options -Indexes
+
+# PHP upload settings
+<IfModule mod_php.c>
+    php_value upload_max_filesize 2M
+    php_value post_max_size 4M
+    php_value max_execution_time 60
+</IfModule>
+
+<IfModule mod_php8.c>
+    php_value upload_max_filesize 2M
+    php_value post_max_size 4M
+    php_value max_execution_time 60
+</IfModule>
